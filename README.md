@@ -61,6 +61,7 @@ space-portfolio/
     |-- index.ts
   |- constants/
     |-- index.ts
+  |- CVs/
   |- lib/
     |-- motion.ts
     |-- utils.ts
